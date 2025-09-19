@@ -1,0 +1,17 @@
+/* li:first-child {
+    color: green;
+}
+
+li:last-child {
+    color: green;
+} */
+
+/* pehle ul ka first li green */
+ul:first-child li:first-child {
+    color: green;
+}
+
+/* last ul ka last li red */
+ul:last-of-type li:last-child {
+    color: red;
+}

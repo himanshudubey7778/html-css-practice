@@ -1,0 +1,49 @@
+h1{color: blue;
+        font-size: 40px;
+        text-align: center;
+}
+
+  p {
+  color: grey;
+} 
+   
+
+#secondHeading{ 
+    color: red;
+}
+#secondparagraph{
+    text-align: center;
+}
+
+.goodLookingpara{
+    color: rgb(136, 36, 36);
+    background-color: darkcyan;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+/* Grouping selector*/
+p, h1 {
+    font-family: arial;
+}
+
+/* pseudo-class */
+a:hover {
+    color: red;
+}
+
+/*  pseudo classes  */
+input:focus {
+    border: 5px, solid red;
+}
+
+p::first-letter {
+    font-size: 2em;
+    color: green;
+}
+
+p::after {
+    content: "\1F600";
+}
